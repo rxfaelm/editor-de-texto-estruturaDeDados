@@ -6,10 +6,10 @@
 **Trabalho 2 – 2026/2**
 
 **Integrantes:**
-- (nome)
-- (nome)
-- (nome)
-- (nome)
+- Rafael Nascimento Melo
+- Ramon Bezerra Lima
+- Thiago Berson de Sousa
+- Gustavo Huan Torres Morais
 
 ## 1. Objetivo
 
